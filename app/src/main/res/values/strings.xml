@@ -1,3 +1,23 @@
 <resources>
     <string name="app_name">publishing123</string>
+    <string name="title">Don\'t Look Back in Anger</string>
+    <string name="lyrics">Slip inside the eye of your mind</string>
+    <string name="name">Oasis</string>
+    <string name="search">최근 검색 기록</string>
+    <string name="search_id">검색에서 재생</string>
+    <string name="main_picture">main_pictur</string>
+    <string name="play">play</string>
+    <string name="device">device</string>
+    <string name="device_name">무손실</string>
+    <string name="skip_L">previous</string>
+    <string name="skip_R">next</string>
+    <string name="back">back</string>
+    <string name="movevert">movevert</string>
+    <string name="check">check</string>
+    <string name="shuffle">shuffle</string>
+    <string name="repeat">repeat</string>
+    <string name="share">share</string>
+    <string name="playlist">playlist</string>
+    <string name="playing">0:00</string>
+    <string name="last">4:47</string>
 </resources>

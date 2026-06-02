@@ -12,7 +12,7 @@
         android:id="@+id/title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Don't Look Back in Anger"
+        android:text="@string/title"
         android:textAlignment="center"
         android:textColor="@color/white"
         android:textSize="23sp"
@@ -28,7 +28,7 @@
         android:id="@+id/lyrics"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Slip inside the eye of your mind"
+        android:text="@string/lyrics"
         android:textColor="@color/white"
         android:textSize="18sp"
         android:textStyle="bold"
@@ -41,7 +41,7 @@
         android:id="@+id/name"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Oasis"
+        android:text="@string/name"
         android:textSize="18sp"
         android:textStyle="bold"
         android:textColor="@color/white"
@@ -54,7 +54,7 @@
         android:id="@+id/search"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="최근 검색 기록"
+        android:text="@string/search"
         android:textSize="16sp"
         android:textColor="@color/white"
         android:textStyle="bold"
@@ -68,7 +68,7 @@
         android:id="@+id/search_id"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="검색에서 재생"
+        android:text="@string/search_id"
         android:textColor="@color/white"
         android:textSize="12sp"
         app:layout_constraintBottom_toBottomOf="@+id/search"
@@ -79,6 +79,7 @@
 
     <ImageView
         android:id="@+id/main_picture"
+        android:contentDescription="@string/main_picture"
         android:layout_width="295dp"
         android:layout_height="295dp"
         android:scaleType="fitCenter"
@@ -91,6 +92,7 @@
 
     <ImageButton
         android:id="@+id/play"
+        android:contentDescription="@string/play"
         android:layout_width="85dp"
         android:layout_height="85dp"
         android:scaleType="fitCenter"
@@ -104,6 +106,7 @@
 
     <ImageButton
         android:id="@+id/device"
+        android:contentDescription="@string/device"
         android:layout_width="23dp"
         android:layout_height="23dp"
         android:scaleType="fitCenter"
@@ -119,7 +122,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="무손실"
+        android:text="@string/device_name"
         android:textSize="12sp"
         android:textStyle="bold"
         android:textColor="@color/white"
@@ -131,7 +134,8 @@
         app:layout_constraintVertical_bias="0.3"/>
 
     <ImageButton
-        android:id="@+id/skipL"
+        android:id="@+id/skip_L"
+        android:contentDescription="@string/skip_L"
         android:layout_width="55dp"
         android:layout_height="55dp"
         android:scaleType="fitCenter"
@@ -144,7 +148,8 @@
         app:layout_constraintHorizontal_bias="0.26"/>
 
     <ImageButton
-        android:id="@+id/skipR"
+        android:id="@+id/skip_R"
+        android:contentDescription="@string/skip_R"
         android:layout_width="55dp"
         android:layout_height="55dp"
         android:scaleType="fitCenter"
@@ -158,6 +163,7 @@
 
     <ImageButton
         android:id="@+id/back"
+        android:contentDescription="@string/back"
         android:layout_width="43dp"
         android:layout_height="43dp"
         android:scaleType="fitCenter"
@@ -172,6 +178,7 @@
 
     <ImageButton
         android:id="@+id/movevert"
+        android:contentDescription="@string/movevert"
         android:layout_width="35dp"
         android:layout_height="35dp"
         android:scaleType="fitCenter"
@@ -186,6 +193,7 @@
 
     <ImageButton
         android:id="@+id/check"
+        android:contentDescription="@string/check"
         android:layout_width="43dp"
         android:layout_height="43dp"
         android:scaleType="fitCenter"
@@ -200,6 +208,7 @@
     
     <ImageButton
         android:id="@+id/shuffle"
+        android:contentDescription="@string/shuffle"
         android:layout_width="35dp"
         android:layout_height="35dp"
         android:scaleType="fitCenter"
@@ -212,22 +221,24 @@
         app:layout_constraintHorizontal_bias="0.06"/>
 
     <ImageButton
-    android:id="@+id/repeat"
-    android:layout_width="38dp"
-    android:layout_height="38dp"
-    android:scaleType="fitCenter"
-    android:src="@drawable/ic_repeat"
-    android:background="@android:color/transparent"
-    app:layout_constraintStart_toStartOf="parent"
-    app:layout_constraintEnd_toEndOf="parent"
-    app:layout_constraintTop_toTopOf="@id/play"
-    app:layout_constraintBottom_toBottomOf="@id/play"
-    app:layout_constraintHorizontal_bias="0.938"/>
+        android:id="@+id/repeat"
+        android:contentDescription="@string/repeat"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_repeat"
+        android:background="@android:color/transparent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/play"
+        app:layout_constraintBottom_toBottomOf="@id/play"
+        app:layout_constraintHorizontal_bias="0.938"/>
 
 
     <ImageButton
         android:id="@+id/share"
         android:src="@drawable/ic_share"
+        android:contentDescription="@string/share"
         android:layout_width="25dp"
         android:layout_height="25dp"
         android:scaleType="fitCenter"
@@ -242,6 +253,7 @@
     <ImageButton
         android:id="@+id/playlist"
         android:src="@drawable/ic_playlist"
+        android:contentDescription="@string/playlist"
         android:layout_width="20dp"
         android:layout_height="20dp"
         android:scaleType="fitCenter"
@@ -256,7 +268,8 @@
 
     <SeekBar
         android:id="@+id/seekbar"
-        android:layout_width="385dp"
+        android:layout_width="0dp"
+        android:layout_margin="15dp"
         android:layout_height="20dp"
         android:maxHeight="3dp"
         android:minHeight="3dp"
@@ -276,7 +289,7 @@
         android:id="@+id/playing"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="0:00"
+        android:text="@string/playing"
         android:textSize="16sp"
         android:textColor="@color/white"
         android:fontFamily="sans-serif"
@@ -291,7 +304,7 @@
         android:id="@+id/last"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="4:47"
+        android:text="@string/last"
         android:textSize="16sp"
         android:textColor="@color/white"
         android:fontFamily="sans-serif"

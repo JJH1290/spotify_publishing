@@ -10,14 +10,15 @@ import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
-    private boolean play_button_boolean = false;
-    private boolean download_button_boolean = false;
+    private boolean isPlaying = false;
+    private boolean isLiked = false;
     private MediaPlayer music;
     private SeekBar seekBar;
 
@@ -38,15 +39,15 @@ public class MainActivity extends AppCompatActivity {
         ImageButton download_button = findViewById(R.id.check);
 
         //Drawable 객체 생성
-        Drawable play_pause = getResources().getDrawable(R.drawable.ic_pause);
-        Drawable play_play = getResources().getDrawable(R.drawable.ic_play);
-        Drawable download_add = getResources().getDrawable(R.drawable.ic_download_add);
-        Drawable download_check = getResources().getDrawable(R.drawable.ic_check);
+        Drawable play_pause = ContextCompat.getDrawable(this, R.drawable.ic_pause);
+        Drawable play_play = ContextCompat.getDrawable(this, R.drawable.ic_play);
+        Drawable download_add = ContextCompat.getDrawable(this, R.drawable.ic_download_add);
+        Drawable download_check = ContextCompat.getDrawable(this, R.drawable.ic_check);
 
         //play_button 클릭 시 이벤트 처리
         play_button.setOnClickListener(v -> {
-            play_button_boolean = !play_button_boolean;
-            if (play_button_boolean) {
+            isPlaying = !isPlaying;
+            if (isPlaying) {
                 play_button.setImageDrawable(play_pause);
                 music.start();
             } else {
@@ -88,8 +89,8 @@ public class MainActivity extends AppCompatActivity {
         handler.postDelayed(runnable, 0);
 
         download_button.setOnClickListener(v -> {
-            download_button_boolean = !download_button_boolean;
-            if(download_button_boolean) {
+            isLiked = !isLiked;
+            if(isLiked) {
                 Toast.makeText(getApplicationContext(), "좋아요 표시한 곡에 추가되었습니다.", Toast.LENGTH_SHORT).show();
                 download_button.setImageDrawable(download_check);
             }
@@ -100,5 +101,11 @@ public class MainActivity extends AppCompatActivity {
         });
 
 
+    }
+
+    protected void onDestroy() {
+        super.onDestroy();
+        music.release();
+        handler.removeCallbacksAndMessages(null);
     }
 }
